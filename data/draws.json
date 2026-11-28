@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-21T20:05:08.721Z",
+  "updatedAt": "2026-11-28T20:54:29.723Z",
   "schedule": {
     "anchorRound": 1,
     "anchorDrawAt": "2002-12-07T20:35:00+09:00",
@@ -16269,6 +16269,19 @@
         45
       ],
       "bonus": 1
+    },
+    {
+      "round": 1252,
+      "date": "2026-11-28",
+      "numbers": [
+        9,
+        19,
+        23,
+        28,
+        33,
+        44
+      ],
+      "bonus": 43
     }
   ]
 }
